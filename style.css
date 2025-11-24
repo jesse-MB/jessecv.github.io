@@ -1,0 +1,122 @@
+body{
+    background-color: silver;
+}
+.content{
+    border: 1px solid red;
+    width: 657px;
+    height: 1080px;
+    margin: auto;
+    border-radius: 5px;
+    background-color: whitesmoke;
+    box-shadow: 6px 6px 6px 1px rgb(124, 121, 121);
+} 
+.stylee{
+    border: 1px solid #dbcac2;
+    height: 1078px;
+    margin-top: 0px;
+    margin-left: 312px;
+    background-color:#dbcac2;
+    position: relative;
+}
+.photo{
+    width: 250px;
+    height: 250px;
+    border-radius: 250px;
+    margin-left: 30px;
+    margin-top: -1070px;
+    background-image: url('IM1.jpg');
+
+}
+
+.NOM{
+    width:250px;
+    height:70px;
+    font-size: 45px;
+    font-weight: bold;
+    color: black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-top: -230px;
+    margin-left: 330px;
+    position: absolute;
+}
+.prenom{
+    width: 300px;
+    height: 70px;
+    font-size: 30px;
+    font-weight: 600;
+    color: grey;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-top: -150px;
+    margin-left: 330Px;
+    position: absolute;
+}
+#cp{
+border: 1px solid #dbcac2 ;
+text-align: center;
+width: 220px;
+border-radius: 20px;
+font-size: 35px;
+margin-top: 100px;
+margin-left: 60px;
+position: relative;
+}
+#exp{
+border: 1px solid #dbcac2 ;
+text-align: center;
+width: 230px;
+border-radius: 20px;
+font-size: 25px;
+margin-top: 50px;
+margin-left: 60px;
+position: relative;
+}
+#num{
+border: 1px solid #dbcac2 ;
+text-align: center;
+width: 220px;
+border-radius: 20px;
+font-size: 35px;
+margin-top: 100px;
+margin-left: 60px;
+position: relative;
+}
+#fr{
+border: 1px solid white ;
+text-align: center;
+width: 180px;
+border-radius: 20px;
+font-size: 25px;
+margin-top: -650px;
+margin-left: 430px;
+position: relative;
+}
+#lg{
+border: 1px solid white ;
+text-align: center;
+width: 180px;
+border-radius: 20px;
+font-size: 25px;
+margin-left: 430px;
+margin-top: 50px;
+position: relative;
+}
+#ci{
+border: 1px solid white ;
+text-align: center;
+width: 180px;
+border-radius: 20px;
+font-size: 25px;
+margin-left: 400px;
+margin-top: 100px;
+position: relative;
+}
+p{
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 10px;
+    margin-left: 50px;
+}
+#p_right{
+    margin-left: 400px;
+    position: relative;
+}
